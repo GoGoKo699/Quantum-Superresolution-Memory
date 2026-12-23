@@ -22,6 +22,12 @@
 
 [Quantum Imaging Calibration](https://github.com/GoGoKo699/Quantum-Imaging-Calibration/tree/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e) trades a separation against independent jitter of uncertain variance. [Quantum Imaging Timing](https://github.com/GoGoKo699/Quantum-Imaging-Timing/tree/fffb5235fbabe42d4787b43aeea2f18040dae1d0) allows common Brownian motion and exploits arrival gaps. Both concern an equal pair versus a single source. Here the doublets are static, the response is known and the nuisance is which end is brighter. A resolution order alone would leave the one-qubit question unanswered.
 
+## Readout after erasure
+
+[Erasure-Hedged Quantum Readout](https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/080d72651d627db18262e3ff741bc4b50663cf9e/science/bounded-memory.md) treats a post-encoding flag, a classical record and a bounded quantum memory. For Haar-distributed qutrits with one qubit it gives a survival-optimal encoder that stays optimal overall from survival probability 73/121 through one. We use its communication rules at the [limiting optical cut](../science/flagged-erasure.md). The optical input has fixed directions. The [basis comparison](https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5293cd2f4f1e76121cae36c11fc9367bccd06ac4/science/telescope.md) exhibits equal effect spectra with different survival and erasure scores for this input.
+
+The optical [fallback bound](../science/fallback-certificate.md) uses equality in binary discrimination and completeness of the first measurement. Its attaining effects permit a rotation with a first-order gain after erasure and at most a second-order survival cost. The exact noisy telescope optimum remains open.
+
 ## Reading boundary
 
 The [bibliography](references.bib) identifies the versions and the [Watrous bridge](../learning/WATROUS_BRIDGE.md) covers textbook tools. The comparison uses selected primary passages and abstracts. In particular the matched-moment supplement to Grace and Guha was checked through indexed material, and the comparison with Deshler et al. uses their abstract and indexed receiver discussion. The proofs here are self-contained at the level of the supplied model. No exhaustive priority claim is intended.

@@ -1,6 +1,6 @@
 # From two points to a memory threshold
 
-The first eleven milestones build a common language for source statistics, quantum decisions and a cut in time. The remaining nineteen follow the optical reduction, gate design and converse through the finite guarantee. Each phase ends with a synthesis. Detailed estimates live in the linked proofs. Section numbers refer to [Watrous](WATROUS_BRIDGE.md).
+The first eleven milestones build a common language for source statistics, quantum decisions and a cut in time. The remaining nineteen follow the optical reduction, gate design and converse through the finite guarantee and a separate test with one flagged erasure. Each phase ends with a synthesis. Detailed estimates live in the linked proofs. Section numbers refer to [Watrous](WATROUS_BRIDGE.md).
 
 ## Background and preliminaries
 
@@ -140,7 +140,7 @@ Builds on M07, M20, M21. See Watrous §3.2 and [receiver](../science/receiver.md
 
 ### M23 · Which information must the gate preserve?
 
-Use the positive versus negative subspaces of the ideal hit test. Only their cross inner products must stay zero in each branch.
+Use the positive versus negative subspaces of the ideal hit test. Only their cross inner products must stay zero in each branch. Explain why an overlap on one record cannot be repaired by an improvement on another. The same equality will constrain the [record left after loss](../science/flagged-erasure.md).
 
 Builds on M09, M19, M22. See Watrous §3.1.1 and [receiver](../science/receiver.md).
 
@@ -170,7 +170,7 @@ Builds on M26. See Watrous §1.2.1, 2.3 and [converse](../science/converse.md).
 
 ### M28 · How large is the guaranteed gap?
 
-Bound the second observer’s gain by a quadratic paid for by the first observer’s measurement moments. Verify its sign on a continuum using exact coefficients.
+Bound the second observer’s gain by a quadratic paid for by the first observer’s measurement moments. Verify its sign on a continuum using exact coefficients. Then use M23 and M26 to impose ideal survival. In the [fallback certificate](../science/fallback-certificate.md), identify the moments fixed by completeness and check why the contact effects attain the bound.
 
 Builds on M19, M27. See Watrous §1.1.3 and [certificate](../science/certificate.md).
 
@@ -183,5 +183,7 @@ Builds on M16, M22, M25, M28. See Watrous §3.2 and [finite](../science/finite.m
 ### M30 · What makes the qubit necessary?
 
 Contrast fixed, revealed and redrawn orientation at the same width. Combine the gate, converse and finite bounds to state exactly which imaging decision needs coherent storage.
+
+Now allow joint access within each half and [one erasure between halves](../science/flagged-erasure.md). Use M18, M23 and M28 to compare the four records with both endpoint strategies at 90% survival. Explain why a small rotation can improve the total even arbitrarily close to full survival. Which symmetry of the [uniformly oriented comparison](https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5293cd2f4f1e76121cae36c11fc9367bccd06ac4/science/telescope.md) is missing here?
 
 Builds on M14, M25, M27, M28, M29. See Watrous §3.1–2 and [interpretation](../science/interpretation.md).
