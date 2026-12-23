@@ -1,0 +1,23 @@
+# Quantum Superresolution Memory
+
+> A static two-source image with hidden bright side gives three conditional signals and two possible separations. One inter-photon qubit with classical feedforward reaches the joint limit.
+
+## Scientific route
+
+- [Experiment](science/experiment.md) fixes spatial units, priors, translation, Gaussian response and coherent storage cost.
+- [Reduction](science/reduction.md) compares the mixed input to readable hit flags, preserves the two-block split and computes the Helstrom score.
+- [Gate design](science/receiver.md) pays for centering and implements a binary instrument on each accepted hit.
+- [Converse](science/converse.md) proves strict loss for a classical message between two joint blocks at every fixed positive signal.
+- [Gap](science/certificate.md) gives an exact polynomial bound for the 4:1 example. The classical ceiling need not be attainable.
+- [Budgets](science/finite.md) separates the large sufficient count from the limiting advantage and smaller-budget illustrations.
+- [Interpretation](science/interpretation.md) compares direct imaging, mode counting, revealed orientation and redrawn orientation. Mix tensor powers for the original question.
+
+## Learning and verification
+
+- [Overview](README.md) gives the story and main numbers.
+- [Bridge](learning/WATROUS_BRIDGE.md) connects the discrimination problem to Watrous.
+- [Milestones](learning/MILESTONES.md) links the prerequisites to the proofs.
+- [Verification](verification/README.md) lists the exact certificate, finite-budget formula and full tensor checks of the circuit.
+- [Attribution](references/RELATED_WORK.md) identifies prior imaging and discrimination methods. See the [bibliography](references/references.bib).
+
+The exponent, the success constant and the minimum memory are separate claims. A stored qubit is counted across arrivals. Fresh within-round workspace, accurate coherent controls and unlimited classical records are allowed. The code simulates ideal filtered hits.
