@@ -34,4 +34,12 @@ Now try to reverse that argument. Finding one message that preserves the require
 
 For a concrete check, inspect the first two rows of the gate. Squaring and adding them on the three-dimensional signal frame gives eigenvalues $`1,a,0`$. The other pair supplies $`0,1-a,1`$. Their sum is identity, and the surviving two amplitudes explain exactly where the qubit goes. The optical filter, the temporal cut and this constructive use of equality are the project-specific steps.
 
+## What does a record say after erasure?
+
+Use Watrous §§2.2–2.3 and Theorem 3.4 again for the [four records](../science/flagged-erasure.md). On record 23 the two retained amplitudes are approximately $`(0.300547,0)`$ for $`z`$ and $`(0.377389,\pm0.454758)`$ for $`p,m`$. The squared lengths give likelihoods 0.090329 and 0.349228 for the two hypotheses. Multiply by the priors before applying the binary test to the second input.
+
+With the qubit, this record contributes about 0.028609 above always guessing wide. After erasure it contributes 0.009163. Measuring the two rows separately gives the receiver an extra classical label and removes their coherence even when the qubit survives. Check that this different measurement scores 0.862522 overall.
+
+To preserve the ideal survival score, enforce the two sign orthogonalities on each record. They limit the likelihoods left on loss. The [affine bound](../science/fallback-certificate.md) adds these constraints over an entire measurement and gives four effects attaining the best fallback. Those effects differ from the four records in the numerical exercise.
+
 Continue to [the implementation and its tests](../verification/README.md) or [the three orientation models](../science/interpretation.md).

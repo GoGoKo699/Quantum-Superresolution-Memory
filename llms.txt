@@ -11,6 +11,8 @@
 - [Gap](science/certificate.md) gives an exact polynomial bound for the 4:1 example. The classical ceiling need not be attainable.
 - [Budgets](science/finite.md) separates the large sufficient count from the limiting advantage and smaller-budget illustrations.
 - [Interpretation](science/interpretation.md) compares direct imaging, mode counting, revealed orientation and redrawn orientation. Mix tensor powers for the original question.
+- [Flagged loss](science/flagged-erasure.md) compares the limiting two-half receiver with every mixture of classical and survival-optimal encoders. The [fallback certificate](science/fallback-certificate.md) bounds all survival-optimal encoders and proves attainment. There is just one erasure after encoding.
+- [Erasure-Hedged Quantum Readout](https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5293cd2f4f1e76121cae36c11fc9367bccd06ac4/science/telescope.md) shows how changing only the input ensemble changes high-survival behavior.
 
 ## Learning and verification
 
